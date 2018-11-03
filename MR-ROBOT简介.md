@@ -31,6 +31,7 @@ MR-ROBOT是基于VR技术的一款虚拟机器人，定位在陪伴机器人，�
 
 与MR-ROBOT 相似的一个例子
 
+[初音未来](https://github.com/SUSTC-XLAB/MR-ROBOT/wiki/Example—初音未来)
 ## MR-ROBOT的优势
 * MR-ROBOT不需要实体，没有昂贵的造价
 * 使用方便，使用手机即可
