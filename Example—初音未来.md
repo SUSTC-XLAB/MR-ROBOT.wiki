@@ -2,7 +2,7 @@
 初音未来是来自日本、有着一头葱绿色发丝的少女型虚拟角色，由Crypton Future Media公司以雅马哈的Vocaloid系列语音合成程序为基础开发, 其声音采样于日本配音演员藤田咲配制的一个同名动漫角色，于2007年8月正式“出道”。[1]
 ![初音未来](https://github.com/SUSTC-XLAB/MR-ROBOT/blob/master/image/初音未来形象1.png)
 
-![初音未来](https://github.com/SUSTC-XLAB/MR-ROBOT/blob/master/image/初音未来形象2.png.jpg)
+![初音未来](https://github.com/SUSTC-XLAB/MR-ROBOT/blob/master/image/初音未来形象2.png.jpg)[2]
 
 如图所示，初音未来是一个虚拟角色，但在第二张图片中我们可以看到她在开演唱会，拥有一个非常立体的形象，能唱能跳，非常生动。这就是这个角色与众不同之处。
 
@@ -28,7 +28,8 @@ MR-ROBOT结合了传统机器人能够立体的显示于人的优点与微软cor
 ## Reference
 
 [1]魏丹.虚拟音乐角色的音乐文化与传播影响——以“初音未来”为例[J].音乐传播,2016(01):122-124.
-https://ent.china.com/pic/rg/11060670/20170909/31340372.html
+
+[2]中华网.初音未来让我们看到的AI未来. <https://ent.china.com/pic/rg/11060670/20170909/31340372.html>
 
 https://baike.baidu.com/item/初音未来/8231955?fr=aladdin
 
