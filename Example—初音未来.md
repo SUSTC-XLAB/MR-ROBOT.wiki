@@ -15,10 +15,17 @@
 ## 初音未来与MR—ROBOT
 MR-ROBOT结合了传统机器人能够立体的显示于人的优点与微软cortana软件的优点，让机器人拥有一个立体的形象，又能够像cortana一样与人有一些交互，同时借鉴了初音未来的例子，通过基于手机的AR技术，让机器人显示出来，既能降低使用实体机器人的高昂价格，不在被实体机器人的制作难题所困扰，又能使机器人拥有一个非常生动的形象。
 就如下图
+![AR恐龙](https://github.com/SUSTC-XLAB/MR-ROBOT/blob/master/image/AR恐龙.jpg)
 
+
+透过手机便能看到书桌上出现了一只恐龙，还能够与它互动。
 初音未来为MR-ROBOT的诞生提供了灵感，但MR-ROBOT与初音未来的不同在于他能陪伴你，与你交流，不再是一个公众的偶像，而是基于AI与AR的一个智能机器人。
 
 ## Reference
 
 [1]魏丹.虚拟音乐角色的音乐文化与传播影响——以“初音未来”为例[J].音乐传播,2016(01):122-124.
 https://ent.china.com/pic/rg/11060670/20170909/31340372.html
+
+https://baike.baidu.com/item/初音未来/8231955?fr=aladdin
+
+https://test.smzdm.com/pingce/p/18368
