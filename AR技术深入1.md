@@ -21,7 +21,7 @@
 
 现在创建3D虚拟对象的常用软件是3DS MAX,3DS max 是目前世界上运用最广泛的三维建模及动画渲染软件。具体使用 3DS MAX 软件进行三维建模的操作在此不做论述，读者可以自行进行相关的学习。如下图，是使用3DS MAX制作的3D虚拟形象。
 ![3DS_桃子](https://github.com/SUSTC-XLAB/MR-ROBOT/blob/master/image/3DS_桃子.jpg)
-![3DS_苹果](https://github.com/SUSTC-XLAB/MR-ROBOT/blob/master/image/3DS_苹果.jpg)
+![3DS_苹果](https://github.com/SUSTC-XLAB/MR-ROBOT/blob/master/image/3DS_苹果.jpg)[3]
 
 在获得3D虚拟对象或者视频以后，可以通过AR软件进行相应的处理与编辑，比如 ARToolKit 开发工具。
 下面是一个3DS模型的导入及绘制流程图
@@ -31,4 +31,9 @@
 通过这篇文档，我们了解到AR虚拟形象制作的要点，至于如何去运用3D MAX或者其他3D建模软件去设计美观的3D模型，读者可以自行查阅相关资料进行学习，相关的一些学习资料请参见：[Learning](https://github.com/SUSTC-XLAB/MR-ROBOT/wiki/Learning) 
 
 [1]杨磊. (2010). 增强现实中虚实交互技术的研究. (Doctoral dissertation, 沈阳航空工业学院 沈阳航空航天大学).
+
 [2]单士源, 张良祖, & 刘美兰. (2003). 一种对虚拟对象进行控制的系统设计. 微计算机信息(11), 21-22.
+
+[3]用3DS max程序贴图制作水果材质.http://www.dijiu.com/article/2005/7-14/Article3508_1.htm
+
+
