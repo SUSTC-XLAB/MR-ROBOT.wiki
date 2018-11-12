@@ -44,7 +44,7 @@ AR通常首先借助于某种设备（最典型的是摄像头）获取“现实
 
 这项技术有数百种可能的应用，其中游戏和娱乐是最显而易见的应用领域。而且可以给人们提供即时信息，这在相当多的领域对所有人都是有价值的。增强现实系统可以立即识别出人们看到的事物，并且检索和显示与该景象相关的数据。这将大大增强现实世界的数据化。
 
-更深入的AR技术请见：[AR技术深入](https://github.com/SUSTC-XLAB/MR-ROBOT/wiki/AR技术深入)
+## 更深入的AR技术请见：[AR技术深入](https://github.com/SUSTC-XLAB/MR-ROBOT/wiki/AR技术深入)
 
 [1]百度百科：https://baike.baidu.com/item/增强现实技术/1497132?fr=aladdin
 
