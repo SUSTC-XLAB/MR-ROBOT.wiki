@@ -26,6 +26,7 @@
 在获得3D虚拟对象或者视频以后，可以通过AR软件进行相应的处理与编辑，比如 ARToolKit 开发工具。
 下面是一个3DS模型的导入及绘制流程图
 ![3DS模型导入及绘制流程图](https://github.com/SUSTC-XLAB/MR-ROBOT/blob/master/image/3DS模型导入及绘制流程图.PNG)
+
 算法是要遍历图像的每一个点，这样的计算量就比较大，如何去改进这个，是很值得研究的一个问题。
 
 通过这篇文档，我们了解到AR虚拟形象制作的要点，至于如何去运用3D MAX或者其他3D建模软件去设计美观的3D模型，读者可以自行查阅相关资料进行学习，相关的一些学习资料请参见：[Learning](https://github.com/SUSTC-XLAB/MR-ROBOT/wiki/Learning) 
